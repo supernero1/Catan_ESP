@@ -1,0 +1,249 @@
+/* Colores de la mesa: madera, pergamino, terracota y dorado. */
+:root {
+  --ink: #493120;
+  --green: #903d28;
+  --muted: #8a7255;
+  --paper: #f2e3c3;
+  --line: #d5bf93;
+  --gold: #bb8b37;
+  --theme-red: #963c27;
+  --theme-red-deep: #642819;
+  --theme-brass: #c8a354;
+  --theme-walnut: #3d2417;
+  --theme-parchment: #f4e7cb;
+  --theme-grain: url('/art/parchment-grain.svg');
+  color: var(--ink);
+  background: #e4cf9f;
+}
+body { background: var(--theme-grain), radial-gradient(ellipse at 30% 0%, #fff0cd, #debe83); }
+input, select { background: #fff7e5; border-color: #cbb284; color: #4f3523; box-shadow: inset 0 2px 3px #7650240c; }
+input::placeholder { color: #a18b6b; }
+input:focus, select:focus { border-color: #b2883e; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline-color: #bd7b27; }
+.topbar {
+  color: #f5dfad;
+  background: repeating-linear-gradient(2deg, #160b0510 0 1px, transparent 1px 6px), linear-gradient(180deg, #65412a, #432719 64%, #352014);
+  border-bottom: 3px solid #bb8b3f;
+  box-shadow: 0 3px 12px #27130c30, inset 0 1px 0 #bc936440;
+}
+.brand { color: #f6d78a; text-shadow: 0 2px 1px #180e08; }
+.brand small, .header-center, .connection, .header-copy { color: #d8bd8e; }
+.brand-mark { color: #ffe0a0; background: linear-gradient(135deg, #bb6534, #7c2c1d); box-shadow: inset 0 0 0 1px #d3a65d; }
+.connection svg, .tiny-star { color: #e3ba69; }
+.connection.offline { color: #f3b88c; }
+.header-divider { background: #9d774c; }
+.connection-dot, .live-dot { background: #c69d4f; }
+.icon-button:hover { background: #d7a55020; }
+.eyebrow { color: #92703f; }
+.eyebrow > span { background: #b78438; }
+.button.primary {
+  color: #fff0c8;
+  background: linear-gradient(180deg, #b05234, #8c3423);
+  border: 1px solid #77301e;
+  box-shadow: inset 0 1px 0 #eaa77470, 0 2px 0 #642719, 0 4px 8px #4a25151a;
+  text-shadow: 0 1px 1px #642719;
+}
+.button.primary:hover:not(:disabled) { background: linear-gradient(180deg, #be6540, #9a4028); box-shadow: inset 0 1px 0 #ecc18980, 0 2px 0 #642719, 0 5px 12px #4a25152b; }
+.button.primary:disabled { background: #b3a084; color: #f4e8d0; border-color: #a18d6e; text-shadow: none; }
+.button.secondary, .end-turn { background: linear-gradient(180deg, #f5e4bd, #e7ce97); border-color: #c8aa70; color: #6e4929; box-shadow: inset 0 1px #fff5dc; }
+.button.secondary:hover:not(:disabled), .end-turn:hover:not(:disabled) { background: #eed5a0; border-color: #a98039; }
+.text-button { color: #8d5130; }
+.danger { color: #a13d29; }
+.tabs button { color: #987d59; }
+.tabs button.active { color: #8e3b27; }
+.tabs button.active:after { background: #a54b2d; }
+
+/* Uso la misma textura de papel en el inicio y en los paneles. */
+.welcome-copy { background: var(--theme-grain), radial-gradient(ellipse at 40% 15%, #fff3d7, #eed9af); }
+.welcome-copy h1 { color: #6f3422; text-shadow: 0 1px #fff7e5; }
+.welcome-copy h1 > span { color: #bd8d35; }
+.hero-text, .welcome-note { color: #8b7253; }
+.welcome-features > span { color: #805d37; }
+.welcome-features svg { color: #b17b36; }
+.entry-card { background: var(--theme-grain), linear-gradient(135deg, #fff5de, #f4e4be); border-color: #ceb07a; box-shadow: 0 8px 25px #6843190e, inset 0 0 0 3px #fff5dd70; }
+.entry-card form > label, .avatar-picker legend { color: #725332; }
+.avatar-picker legend > span { color: #9b815c; }
+.or-divider { color: #a38b65; }
+.or-divider > span { background: #dcc79e; }
+.solo-button { color: #8c5c35; }
+.solo-button:hover { color: #943e27; }
+.welcome-island { border-color: #c8a464; }
+.island-caption h2 { color: #ffe9b3; text-shadow: 0 2px 10px #1d271d80; }
+.island-caption .eyebrow { color: #ead6ae; }
+.island-coordinate, .welcome-map-controls { color: #e1d0ac; }
+.welcome-map-controls .icon-button { border-color: #eed8a966; background: #422a1c55; }
+.welcome-map-controls .icon-button[aria-pressed=true] { background: #9b642dc9; }
+.floating-badge { color: #7c5830; border: 1px solid #bfa06a; background: var(--theme-grain), #f7e6bfed; box-shadow: 0 4px 16px #20140c30; }
+.floating-badge > span { color: #bb7d2d; }
+.avatar-option { background: #ecdbb7; border-color: #dbc398; }
+.avatar-option:hover { background: #f4e2bb; border-color: #c2a06b; }
+.avatar-option.chosen { background: #eacb8b; border-color: #aa6c2c; box-shadow: 0 0 0 2px #b17b3324; }
+.avatar-option > span { color: #8d704b; }
+.avatar-option.chosen > span { color: #754321; }
+.avatar-option > i { background: #973e28; border-color: #f3dfb3; }
+.invited-banner { background: #f1dfb6; border-color: #d7b97d; color: #8e5d2b; }
+.invited-banner small { color: #8b7553; }
+
+/* Marco de madera para el tablero, sin cambiar los colores del mar ni los terrenos. */
+.table-area { background: var(--theme-grain), radial-gradient(ellipse at 50% 0%, #fff2d4, #ead2a2); }
+.table-top h1 { color: #713c25; }
+.table-top .eyebrow { color: #a17b40; }
+.view-toggle { border-color: #b18a51; background: linear-gradient(180deg, #6b472d, #4d301e); box-shadow: inset 0 1px #b6925c50, 0 1px 2px #41200e20; }
+.view-toggle button { color: #e1c699; }
+.view-toggle button.active { color: #63341e; background: linear-gradient(180deg, #fbe5aa, #dab46a); box-shadow: inset 0 1px #fff6d6, 0 1px 4px #20100760; }
+.view-toggle button:hover:not(.active) { background: #e6bd6b20; color: #fff1c8; }
+.map-stage { border: 4px solid #77502f; box-shadow: 0 0 0 1px #c7a56a, 0 3px 0 #4f301b, 0 5px 14px #57301c24, inset 0 0 12px #172c3440; border-radius: 10px; }
+.map-label { color: #f5e2b1; }
+.map-label small, .map-hint { color: #ead8b3; }
+.map-tool { color: #6b4527; border-color: #d3ad6b; background: linear-gradient(145deg, #fff0cbe8, #dec28ceb); box-shadow: inset 0 1px #fff6d4, 0 2px 4px #152d3230; }
+.map-tool:hover, .map-tool.active { background: #f7d791; color: #843d21; }
+.selection-banner { background: var(--theme-grain), #fff0c9f2; color: #75512c; border: 1px solid #c69a54; box-shadow: 0 3px 12px #33200c30; }
+.selection-banner button { color: #8f6538; }
+.pulse-dot { background: #ad612d; }
+.terrain-tooltip { background: #42291aef; border: 1px solid #b78e4f; color: #fff0c9; }
+.keyboard-places { color: #8c673e; }
+.resource-hand__heading h2 { color: #68432a; }
+.resource-hand__heading h2 span, .resource-hand__heading > span { color: #947752; }
+.resource-hand__cards:focus-visible { outline-color: #a16b2c; }
+.resource-hand__card { background: #423120; }
+.resource-hand__art::after { background: linear-gradient(180deg, #24140818, transparent 35%, #281b0d12 52%, #281b0fe0 84%, #281b0f 100%); }
+.resource-hand__emblem { background: #302414df; }
+.resource-hand__quantity { color: #4f321d; }
+.resource-hand__card.is-empty .resource-hand__quantity { color: #715d42; }
+.resource-hand__card--development:focus-visible { outline-color: #a16b2c; }
+
+/* Mantengo el color de cada jugador para distinguir los asientos. */
+.players-sidebar { background: var(--theme-grain), linear-gradient(90deg, #ead3a7, #f2e0ba); border-color: #b8955d; }
+.section-heading h2, .section-heading h3, .activity-heading h3 { color: #73512e; }
+.section-heading > span, .section-heading > svg { color: #aa8752; }
+.player-card { background: var(--theme-grain), linear-gradient(145deg, #fff2d5, #ecd7ad); border-color: #ccb182; box-shadow: 0 2px 4px #59311c0c, inset 0 1px #fff7df; }
+.player-card.active-player { background: var(--theme-grain), linear-gradient(145deg, #fff3cf, #edcf90); }
+.player-name strong { color: #5d3c24; }
+.player-name strong > span { color: #91642f; background: #e6cda0; }
+.player-name small, .player-stats > span { color: #95754d; }
+.player-stats { border-color: #dcca9f; }
+.player-score > b { color: #93532b; }
+.player-score > small { color: #a4804e; }
+.player-card .avatar > i { border-color: #f4dfb5; }
+.empty-player { color: #9c774a; border-color: #bda273; background: #e5cfa32b; }
+.empty-player:hover { background: #e9d0a078; border-color: #a17436; }
+.empty-player small { color: #ad8d5f; }
+.activity-heading, .chat-form { border-color: #ceb487; }
+.log-dot { background: #b59860; }
+.log-entry p { color: #93734e; }
+.log-entry.dice p { color: #804b2c; }
+.activity-log, .actions-sidebar { scrollbar-color: #c4a16c transparent; }
+.chat-form, .chat-form button { color: #a27a45; }
+.chat-form input { color: #725131; }
+.sidebar-bottom { color: #a08052; background: #e5cda0; border-color: #cfb17d; }
+
+/* Botones y paneles de la partida, la sala de espera y los intercambios. */
+.actions-sidebar { background: var(--theme-grain), linear-gradient(90deg, #f0ddb5, #ead0a2); border-color: #b8955d; }
+.turn-panel, .build-panel, .goals-panel, .turn-panel:has(.lobby-checks) { border-color: #d1b784; }
+.turn-label { color: #a4612f; }
+.turn-panel h2, .actions-sidebar .turn-panel h2 { color: #7d3c24; }
+.turn-panel > p { color: #91714c; }
+.build-button { border-color: #dcc297; }
+.build-button > .build-icon { color: #a26e32; border-color: #cfb178; background: linear-gradient(145deg, #f8e9c7, #e4ca98); }
+.build-detail > strong { color: #795132; }
+.build-detail small, .build-button > svg { color: #aa8b5e; }
+.build-button:hover:not(:disabled) { background: #e5c78c55; }
+.build-button.selected { background: #f2d69e; outline-color: #b6843c; }
+.trade-button { background: linear-gradient(180deg, #f1dda9, #e6c68a); border-color: #c6a262; color: #875229; }
+.trade-button:hover:not(:disabled) { background: #f2d295; }
+.victory-progress > b { color: #965d2e; }
+.victory-progress > b span, .victory-progress > span { color: #aa8955; }
+.victory-progress > div { background: #d9c39a; }
+.victory-progress i { background: linear-gradient(90deg, #a04a2c, #d6a24b); }
+.goal { color: #ad803d; }
+.goal > span { color: #8d6538; }
+.goal small, .goal > b { color: #ae8a50; }
+.end-turn-panel { background: var(--theme-grain), #ead0a2; box-shadow: 0 -6px 12px #ead0a2; }
+.end-turn-panel > span { color: #aa8a5c; }
+.dice-tray .die { color: #7c3723; background: #fff0c7; border-color: #c9a46a; box-shadow: 1px 3px 0 #b79a67, 0 6px 12px #6e482213; }
+.dice-tray .die:nth-child(2) { background: #af4a2d; color: #ffe2a1; border-color: #873820; box-shadow: 1px 3px 0 #6e2c1d; }
+.dice-total { color: #a0642b; }
+.dice-total small, .dice-caption { color: #a78a59; }
+.game-footer { background: #d9bd87; border-color: #be995b; color: #8a683c; }
+.game-footer button { color: #80572e; }
+.lobby-overlay { background: var(--theme-grain), linear-gradient(150deg, #fff2d3f5, #efd4a2f5); border-color: #c49b56; box-shadow: 0 12px 45px #2b1b1150, inset 0 0 0 3px #f8e9c170; }
+.lobby-emblem { color: #a66d2e; background: #e9cd95; border: 1px solid #cfaa68; }
+.lobby-overlay h2 { color: #793d25; }
+.lobby-overlay p { color: #92704a; }
+.room-code-button { color: #8c4428; background: #f7e3b8; border-color: #ba9558; }
+.lobby-checks { color: #95703d; }
+.lobby-checks .pending-check { color: #b39970; }
+.reconnect-banner { background: #7a4428f0; border: 1px solid #d6a55a; }
+.modal-backdrop { background: #2f1c14b8; }
+.modal { background: var(--theme-grain), linear-gradient(145deg, #fff3d7, #f0dbb2); border-color: #d1af70; box-shadow: 0 25px 90px #21100760, inset 0 0 0 4px #fff4d880; scrollbar-color: #c8a56c transparent; }
+.modal h2 { color: #783d24; }
+.modal-intro { color: #8b6c47; }
+.close-modal { color: #a4804b; }
+.close-modal:hover { background: #e5c58d; }
+.invite-code { color: #934e29; background: #edd6a5; border-color: #b18a4b; }
+.network-info { background: #ead5ab; color: #9b7d50; }
+.network-info strong { color: #886034; }
+.network-url { background: #fff0cd; border-color: #c7a96e; color: #95632f; }
+.share-link-label, .invite-steps { color: #8a663c; }
+.share-link-label input { color: #7a4a2a; background: #fff0cf; }
+.invite-steps li:before { color: #935e2b; background: #e4c589; }
+.bank-trade, .bank-trade label, .picker-heading { color: #906b3c; }
+.bank-supply > span { color: #9b8057; }
+.resource-picker > div { border-color: #dec9a0; }
+.resource-picker > div > span:nth-child(2) { color: #8b643d; }
+.counter { border-color: #c6a46e; }
+.counter button { color: #90602f; background: #ebd2a0; }
+.counter button:hover:not(:disabled) { background: #e0b971; }
+.counter output { color: #604026; background: #fff3d7; }
+.discard-count { color: #9a7749; }
+.rules-grid article > span { color: #bd9753; }
+.rules-grid h3, .rule-costs > div { color: #8b542e; }
+.rules-grid p, .rule-note { color: #97774f; }
+.rules-link { color: #a1662d; }
+.fan-note { color: #aa8e61; }
+.dev-item { color: #93713f; background: #edd9b0; border-color: #cfb27b; }
+.dev-item.chosen { border-color: #ad7934; background: #f2d397; }
+.dev-icon { color: #b57d2d; background: #fff0c3; border-color: #d4b574; }
+.dev-play h3, .dev-play label { color: #8e6535; }
+.empty-state { color: #b49458; }
+.empty-state h3 { color: #946933; }
+.empty-state p { color: #ab8a58; }
+.trade-notification { background: var(--theme-grain), #fff0cc; border-color: #c7a368; box-shadow: 0 9px 45px #42231340; }
+.trade-notification-icon { color: #a26b31; border-color: #c9a364; background: #ebce93; }
+.trade-notification > div:nth-child(2) > strong { color: #8b532a; }
+.trade-notification > div:nth-child(2) > span { color: #a3824c; }
+.toast { color: #865a30; background: #fff0c9; border-color: #cfab68; box-shadow: 0 6px 30px #4b2b172b; }
+.toast > button { color: #a47d41; }
+.victory-backdrop { background: #342012d6; }
+.victory-card { background: var(--theme-grain), linear-gradient(145deg, #fff2ce, #e9ca8f); border: 1px solid #b98e40; box-shadow: 0 20px 70px #28150e80; }
+.victory-crown { color: #a76620; background: #efd49b; border-color: #c7a057; }
+.victory-card h2 { color: #8b3d23; }
+.victory-card > p { color: #a17d43; }
+.final-ranking, .final-ranking > div { border-color: #d3b57c; }
+.final-ranking > div { color: #936633; }
+.final-ranking > div > span { color: #b18a46; }
+.final-ranking strong { color: #a26a27; }
+
+/* Oscurezco los textos pequeños para que se lean bien sobre el pergamino. */
+.hero-text, .welcome-note, .welcome-features > span, .or-divider,
+.avatar-picker legend > span, .avatar-option > span,
+.section-heading > span, .player-name small, .player-stats > span,
+.empty-player, .empty-player small, .log-entry p, .sidebar-bottom,
+.turn-panel > p, .build-detail small, .victory-progress > b span,
+.victory-progress > span, .goal small, .goal > b, .end-turn-panel > span,
+.dice-caption, .lobby-overlay p, .lobby-checks, .lobby-checks .pending-check,
+.modal-intro, .network-info, .invite-steps, .bank-supply > span,
+.rules-grid p, .rule-note, .fan-note, .empty-state p,
+.trade-notification > div:nth-child(2) > span, .victory-card > p,
+.resource-hand__heading h2 span, .resource-hand__heading > span {
+  color: #806142;
+}
+
+@media (max-width: 700px) {
+  .topbar { border-bottom-width: 2px; }
+  .welcome-island { border-bottom-color: #b89250; }
+  .map-stage { border-width: 3px; }
+  .players-sidebar { border-bottom: 1px solid #c7a36b; }
+  .actions-sidebar { border-top-color: #c7a36b; }
+  .island-caption .eyebrow { color: #efdeba; }
+}
